@@ -30,3 +30,4 @@ The app uses PDO prepared statements, password hashing, session authentication, 
 - Reports: `modules/reports/index.php`
 - Files: `modules/files/index.php`
 - Users: `modules/users/index.php`
+"# Therapy-management-System" 
